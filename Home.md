@@ -17,7 +17,12 @@ Build an automatically controlled efficiently movable pick and place bot which p
 |8. | How should your model be designed? | It should be aesthetically pleasing and durable. |y|||
 |9. | What is the proper motor sizing of the robot?| Motor should be small in size.|||y|
 |10.| What is the deadline to deliver this model? | 2 months. |||y|
- 
+|11.| How  fast should be this model ?|It should pick and place up to fifty products per hour. |y|||
+|12.| do you want any battery backup? |Yes, at least 2 hours of backup is needed. |y|||
+|13.| What amount of weight should the model lift?| It should lift up to 2 kg of weight. |||y|
+|14.| What should be the reaction time of the arm of your model?| It should be 12 to 15 seconds. |y|||
+|15.| should your model be automatic or remote controlled?|It should have bot the options. |||y|
+|16.| should your model be controlled by blue-tooth connection?| Yes.||||
 
 
 ## INTRODUCTION:
