@@ -11,7 +11,9 @@ Build an automatically controlled efficiently movable pick and place bot which p
 
 Pick and place robots are commonly used in modern manufacturing environments. Pick and place automation speeds up the process of picking up parts or items and placing them in other locations. Automating this process helps to increase production rates.
 
-### BENEFITS OF A OICK AND PLACE ROBOT:
+AARUSHI ADD HERE.........
+
+### BENEFITS OF A PICK AND PLACE ROBOT:
 
 The primary benefits of pick and place robots are speed and consistency. Robots can be customized to meet specific production requirements, and they’re easily programmable so they can be used for multiple applications. While designs vary, pick and place robots are often small in size and lightweight, making them ideal for use in applications where space is limited.
 
