@@ -1,8 +1,4 @@
 ## NEED STATEMENT:
- 
-PICK AND PLACE BOT.
-
-## PROBLEM DEFINITION:
 
 Build an automatically controlled efficiently movable pick and place bot which picks up the load of about 6-8 kgs and places it a particular place. The reaction time of the model should be 15sec. It should be aesthetically pleasing and durable. The size of the model should be 25cm*25cm*25cm and the cost of making the bot should not exceed Rs.10000. The time constraint for making the bot is 3 months. It should pick and place the about 50-60 objects from one place to another in one hour and should have an accuracy of about 0.1sec. It should detect and notify of the damage (in case) in the model. It should have good battery backup. The weight of the model should not exceed 5kgs. 
 
