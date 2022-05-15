@@ -119,7 +119,7 @@ arm 90, 180, 270, 360 degrees according to requirement and with correspondence t
 # CONCLUSION
 A robotic arm is type of a mechanical arm which function is as similar to human arm. After detailed study, it is easily programmable and to operate. It is fully automatic system but one can operate it manually also. Conclusively, this project helps to find solution for difficulties coming in
 industrial automation. The robotic arm is used for material handling, object sorting, welding, grinding, spray painting purposes. A successful model of Pick and Place Robotic Arm has designed using PLC.
-#SOURCES:
+#SOURCE
 [1] ROBOT ARM CONTROL WITH ARDUINO By Abdel latif Baba.
 [2] Design, Manufacturing and Analysis of Robotic Arm with SCARA Configuration Kaushik Phasale, Praveen Kumar, Akshay Raut, Ravi Ranjan Singh, Amit Nichat and Deparatment of Mechanical Engineering, JSPM’s Bhivarabai Sawant Institute of Technology & Research, Wagholi, Pune, Maharasthra, India.
 [3] Object detection and recognition for a pick and place Robot by Rahul Kumar ; Sunil Lal ; Sanjesh Kumar ; Praneel Chand published in Asia-Pacific World Congress on Computer Science and Engineering.
