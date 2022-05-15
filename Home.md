@@ -5,7 +5,7 @@ Build an automatically controlled efficiently movable pick and place bot which p
 ## PROBLEM DEFINITON: 
 |SL.NO | QUESTIONS | ANSWERS | OBJECTIVES | FUNTIONS | CONSTRAINTS |
 |------|-----------|---------|------------|----------|-------------|
-|How should the model be controlled?| It should be controlled automatically |y | | |
+| 1. |How should the model be controlled?| It should be controlled automatically |y | | |
 
 AARUSHI CONTINUE HERE......
 
