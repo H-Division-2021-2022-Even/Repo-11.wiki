@@ -9,6 +9,7 @@ Build an automatically controlled efficiently movable pick and place bot which p
 |------|-----------|---------|------------|----------|-------------|
 | 1. |How should the model be controlled?| It should be controlled automatically |y | | |
 | 2. |What will be your budget for making this model?| it should be cost efficient. |y|||
+|3. | 
 AARUSHI CONTINUE HERE......
 
 
