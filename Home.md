@@ -21,27 +21,17 @@ Build an automatically controlled efficiently movable pick and place bot which p
 |12.| do you want any battery backup? |Yes, at least 2 hours of backup is needed. |y|||
 |13.| What amount of weight should the model lift?| It should lift up to 2 kg of weight. |||y|
 |14.| What should be the reaction time of the arm of your model?| It should be 12 to 15 seconds. |y|||
-|15.| should your model be automatic or remote controlled?|It should have both the options. |||y|
-|16.| should your model be controlled by blue-tooth connection?| Yes.||y||
-
-
+|15.| should your model be automatic or remote controlled?|It should have bot the options. |||y|
+|16.| should your model be controlled by blue-tooth connection?| Y||||
+|17.|How will the model be used?| The model should pick up the load from one place and should place it at the other place||y|
+|18.|What should the reaction time of the model be?|The reaction time of the model should be 15 sec . |y||
+|19.|Do you want any sensors in the model?|Yes, we need the sensors to be used in the model so that they sense the different objects placed.|y||
+|20.|Do you need battery backup?| Yes we need the battery backup for at least 2-hours|y||
 ## INTRODUCTION:
 
 Pick and place robots are commonly used in modern manufacturing environments. Pick and place automation speeds up the process of picking up parts or items and placing them in other locations. Automating this process helps to increase production rates.
 
-The 
-present system provides an automated solution for industry 
-requirements for pick and place operation. Robotic pick 
-and place automation speed up the process of picking parts
-up and placing them in new location, increasing production 
-rate. In this project we are designing complete model of 
-pick and place robotic arm. The process variables that are 
-to be controlled in this project are movement of arm, 
-position of arm, etc. The project includes creating a model.
-The complete process is controlled by using Programmable 
-Logic Controller (PLC). In this model the object is picked 
-by arm automatically from conveyor belt and place it to 
-desired position.
+The present system provides an automated solution for industry requirements for pick and place operation. Robotic pick and place automation speed up the process of picking parts up and placing them in new location, increasing production rate. In this project we are designing complete model of pick and place robotic arm. The process variables that are to be controlled in this project are movement of arm, position of arm, etc. The project includes creating a model. The complete process is controlled by using Programmable Logic Controller (PLC). In this model the object is picked by arm automatically from conveyor belt and place it to desired position.
 
 ### BENEFITS OF A PICK AND PLACE ROBOT:
 
