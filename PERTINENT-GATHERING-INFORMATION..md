@@ -3,7 +3,7 @@ ADITI KHYADAD:
 
 ## MATERIALS REQUIRED:
 
-1. Arduino:
+### 1. Arduino:
 
 Arduino Uno is a microcontroller board based on the ATmega328P (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz ceramic resonator (CSTCE16M0V53-R0), a USB connection, a power jack, an ICSP header and a reset button.
 * Flash Memory: 32 KB 
@@ -11,7 +11,7 @@ Arduino Uno is a microcontroller board based on the ATmega328P (datasheet). It h
 * Clock Speed: 16 MHz
 * Length: 68.6 mm
 
-2.DC Motor Driver L293D:
+### 2.DC Motor Driver L293D:
 
 The L293D is a 16-pin Motor Driver IC which can control a set of two DC motors simultaneously in any direction. The L293D is designed to provide bidirectional drive currents of up to 600 mA (per channel) at voltages from 4.5 V to 36 V (at pin 8!). You can use it to control small dc motors - toy motors.
 
@@ -21,7 +21,7 @@ The L293D is a 16-pin Motor Driver IC which can control a set of two DC motors s
 *  Output Current 600mA Per Channel
 *  Peak Output Current 1.2A Per Channel.
 
-3.DC Motor:
+### 3.DC Motor:
 
 What are DC motors?
 A Direct Current (DC) motor is a motor that turns energy from a direct current and turns this into mechanical energy. The first DC motor was developed around the 1830's-1840s. They were commercially unsuccessful, because these motors were battery powered and batteries were still very expensive and the quality was low.
@@ -31,15 +31,16 @@ A Direct Current (DC) motor is a motor that turns energy from a direct current a
 *  No-Load Current=60mA(max)
 *  Load Current=300mA(max)
 
-4.Power supply:
+### 4.Power supply:
 
 Enough supply of Power required for the working of the bot. 
 
-5.Wires:
+### 5.Wires:
 
 For making various connections, Wires are used.
 
-6. Apps or applications on Android Phones:
+### 6. Apps or applications on Android Phones:
+
 * Android is an open-source operating system which means
 * It was built to be truly open.
 * Android is built on the open Linux Kernel.
@@ -48,9 +49,13 @@ For making various connections, Wires are used.
 * An android app is meant for phones with an android based operating systems. They can be downloaded from the android app Market which is pre-loaded on 
   every android phone.
 
+### 7. Sensors:
+
+A sensor is a device that detects and responds to some type of input from the physical environment. The specific input could be light, heat, motion, moisture, pressure, or any one of a great number of other environmental phenomena.
+
 ## MECHANISM:
 
-
+The pick and place machine has a head on an arm which can reach all the reels, tubes, etc and it picks them up and then places them onto the board. The head uses a small vacuum to pick the components up and then release them onto the board.
 
 ## CIRUIT DIAGRAM: 
 ![exploration](https://user-images.githubusercontent.com/105139709/168486024-5f800ffe-7494-4c2e-b1c5-7d7d2174b383.png)
@@ -72,7 +77,6 @@ For making various connections, Wires are used.
 
 * Google.com
 * Youtube.com
-* References
 * www.arduino.org
 * www.beyondlogic.org
 * www.wikipedia.org
