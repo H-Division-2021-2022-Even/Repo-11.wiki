@@ -1,30 +1,5 @@
-                                         Pick and Place Robotic ARM using PLC
 
-# Materials required:
-1)Robotic arm: An artificial arm developed structure to ease complex tasks used to pick up heavy loads to do complex works with perfection and speed.
-2)PLC: Programmable logic controller is an electronic device used in many industries to monitor and control building systems and production processes.
-3)Grippers: Grippers are those which are used for testing and increasing the strength of the hands.
-4)spur gears: The most common type of gears which are having straight teeth and are mounted on parallel shift. they are used to create very large gear reduction.
-5)Conveyer belt: Conveyer belt is the medium of transport of materials on it.
-6)DC motors: used for gripper movement, arm up down movement, rotation of arms and conveyer belt movement.
-The specifications are:10 RPM 12 VDC motors with metal gear box with shaft of diameter 6mm
-Pick and Place Robotic ARM using PLC
-Abstract— This paper outlines the various stages of
-operations involved in the pick and place robotic arm. It is an
-automated material handling system is synchronizing the
-movement of robotic arm to pick the object moving on a
-conveyor belt. Nowadays various advanced robots are used in
-industries but still controlling is done manually or using
-processors likewise Arduino, microcontroller. But
-microprocessors have several disadvantages so these
-disadvantages can be overcome by PLC. Here Programmable
-logic and controller is used for controlling and operating
-robotic arm. All the various problems of this process have
-been analyzed properly and have been taken into
-consideration while programming and designing the pick and
-place robotic arm.
-Keywords – Automation, PLC, Pick and Place Robotic Arm.
-I. INTRODUCTION
+ #INTRODUCTION
 “To design, build, and test a Pick and Place Robotic Arm System using Programmable Logic Controller (PLC). The present system provides an automated solution for industry requirements for pick and place operation. Robotic pick and place automation speed up the process of picking parts up and placing them in new location, increasing production requirements for pick and place operation. Robotic pick and place automation speed up the process of picking parts up and placing them in new location, increasing production rate. In this project we are designing complete model of pick and place robotic arm. The process variables that are to be controlled in this project are movement of arm, position of arm, etc. The project includes creating a model.
 The complete process is controlled by using Programmable Logic Controller (PLC). In this model the object is picked by arm automatically from conveyor belt and place it to desired position.
 Robotics-Robotics is an interdisciplinary branch of
@@ -33,7 +8,7 @@ engineering and science. It includes –
 2. Electronic engineering,
 3. Information engineering,
 4. Computer science
-5. Instrumentation and others
+5. Instrumentation engineering
 # Materials required:
 1)Robotic arm: An artificial arm developed structure to ease complex tasks used to pick up heavy loads to do complex works with perfection and speed.
 2)PLC: Programmable logic controller is an electronic device used in many industries to monitor and control building systems and production processes.
