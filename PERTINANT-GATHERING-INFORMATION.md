@@ -104,5 +104,8 @@ designed using PLC.
 2)Industrial application.
 3)For pick and place of objects.
 4)Reduces time Maintenance Product packing.
+
+
 #REFERENCE
 Published by:http://www.ijert.org
+(International Journal of Engineering Research and Technology)
