@@ -86,32 +86,18 @@ They are:
 BLOCK DIAGRAM -
 The block diagram represents the simplified principle of any project. Here, the block diagram of pick and place robotic arm is as shown in fig. which one simply example the whole working of the robotic arm. The block diagram has following parts like PLC, Power supply, Sensors, Input switch, Program memory is used to take decision according to the inputs status and then transfer it to the output devices through output channels. Given fig consists of switches, PLC and output device. Here, the system requires 230VAC power supply which is converted into 24V through PLC. Mitsubishi FX5u PLC is used in the project. Here program is stored in program memory and according to program input and output module works. Here conveyor belt, and sensor also 2
 2 pushbuttons are used as input while for output 3 DC motors are used.
-Fig. 3.1 Mechanical Design
+
 #  METHODOLOGY
-The proposed idea of this project is to develop and design Pick and Place Robotic Arm which can be controlled by using PLC. The idea was to design an automated system for industrial purpose so that could be able to control it from anywhere and at any time. 1st motor was situated at gripper position, 2nd motor used for up-down movement of arm, 3rd motor used for rotation of arm and 4th motor was used to operate conveyor. The implementation is shown in
-Fig.4.1 below.
+The proposed idea of this project is to develop and design Pick and Place Robotic Arm which can be controlled by using PLC. The idea was to design an automated system for industrial purpose so that could be able to control it from anywhere and at any time. 1st motor was situated at gripper position, 2nd motor used for up-down movement of arm, 3rd motor used for rotation of arm and 4th motor was used to operate conveyor.
 START
 0
 STOP
-ARM COMES
-BACK AT
-ORIGINAL
-POSITON
-ARM PLACES THE
-OBJECT AT
-DESIRED POSITION
-OBJECT
-PICKEDUPBY
-ARM
-OBJECT
-DETECTIONBY
-SENSOR
-CONVEYOR
-START
-.
+ARM COMESBACK AT ORIGINAL POSITON
+ARM PLACES THE OBJECT AT DESIRED POSITION
+OBJECTPICKED UP BY ARM
+OBJECTDETECTION BY SENSOR,CONVEYOR
 
-AC
-SUPPLY
+START AC SUPPLY
 Power
 Supply
 PROGRAM
@@ -122,23 +108,11 @@ UNIT(CPU)
 MOVEMENT
 OF ROBOTIC
 ARM
-I
-N
-P
-U
-T
-O
-U
-T
-P
-U
-T
-PUSH
-BUTTON
-S
-International Journal of Engineering Research & Technology (IJERT)
+INPUT
+OUTPUT
+PUSH BUTTON S
+International Journal of Engineering Research & Technology (IJER)
 
-Figure 3.1 shows the mechanical design for robotic arm.
 The system will start by pressing a start push button. The conveyor belt will start moving. The object is placed on the conveyor belt. As the conveyor starts moving, the sensor will detect the object. Here we can use proximity sensor for nonmetallic material, inductive sensor for metallic objects. And after detection of object, conveyor will stop automatically. The robotic arm automatically picks the object placed on conveyor and it will rotate the
 arm 90, 180, 270, 360 degrees according to requirement and with correspondence to timer given by PLC and placed the object at desired position.
  Actual Setup
@@ -146,11 +120,8 @@ arm 90, 180, 270, 360 degrees according to requirement and with correspondence t
 A robotic arm is type of a mechanical arm which function is as similar to human arm. After detailed study, it is easily programmable and to operate. It is fully automatic system but one can operate it manually also. Conclusively, this project helps to find solution for difficulties coming in
 industrial automation. The robotic arm is used for material handling, object sorting, welding, grinding, spray painting purposes. A successful model of Pick and Place Robotic Arm has designed using PLC.
 REFERENCES
-[1] ROBOT ARM CONTROL WITH ARDUINO By Abdellatif
-Baba.
-[2] Design, Manufacturing and Analysis of Robotic Arm with
-SCARA Configuration Kaushik Phasale1, Praveen Kumar2,
-Akshay Raut3, Ravi Ranjan Singh4, Amit Nichat5 1,2,3,4Students, 5Assitant Proffesor, Deparatment of Mechanical Engineering, JSPM’s Bhivarabai Sawant Institute of Technology & Research, Wagholi, Pune, Maharasthra, India.
+[1] ROBOT ARM CONTROL WITH ARDUINO By Abdel latif Baba.
+[2] Design, Manufacturing and Analysis of Robotic Arm with SCARA Configuration Kaushik Phasale, Praveen Kumar, Akshay Raut, Ravi Ranjan Singh, Amit Nichat and Deparatment of Mechanical Engineering, JSPM’s Bhivarabai Sawant Institute of Technology & Research, Wagholi, Pune, Maharasthra, India.
 [3] Object detection and recognition for a pick and place Robot by Rahul Kumar ; Sunil Lal ; Sanjesh Kumar ; Praneel Chand published in Asia-Pacific World Congress on Computer Science and Engineering.
 [4] GUI Based Pick and Place Robotic Arm for Multipurpose Industrial Applications by Rasika Yenorkar ; U. M. Chaskar in 2018 Second International Conference on Intelligent Computing and Control Systems(ICICCS).
 [5] Motion Control of Robotic Arm for Micro- Positioning in Industrial Application by Prachi
