@@ -9,8 +9,9 @@ Build an automatically controlled efficiently movable pick and place bot which p
 |------|-----------|---------|------------|----------|-------------|
 | 1. |How should the model be controlled?| It should be controlled automatically |y | | |
 | 2. |What will be your budget for making this model?| It should be cost efficient. |y|||
-|3. | What should be the weight of the load your model holds | It should not exceed 5 kg. |y|||
-
+|3. | What should be the weight of the load your model holds | It should not exceed 5 kg. | |||
+|4. | What should be the dimension of your model | It should be 25cm*25cm*25cm. |||
+ 
 
 
 ## INTRODUCTION:
