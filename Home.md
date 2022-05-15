@@ -8,7 +8,19 @@ Build an automatically controlled efficiently movable pick and place bot which p
 
 Pick and place robots are commonly used in modern manufacturing environments. Pick and place automation speeds up the process of picking up parts or items and placing them in other locations. Automating this process helps to increase production rates.
 
-AARUSHI ADD HERE.........
+The 
+present system provides an automated solution for industry 
+requirements for pick and place operation. Robotic pick 
+and place automation speed up the process of picking parts
+up and placing them in new location, increasing production 
+rate. In this project we are designing complete model of 
+pick and place robotic arm. The process variables that are 
+to be controlled in this project are movement of arm, 
+position of arm, etc. The project includes creating a model.
+The complete process is controlled by using Programmable 
+Logic Controller (PLC). In this model the object is picked 
+by arm automatically from conveyor belt and place it to 
+desired position.
 
 ### BENEFITS OF A PICK AND PLACE ROBOT:
 
