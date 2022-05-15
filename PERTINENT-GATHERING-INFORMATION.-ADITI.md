@@ -65,11 +65,11 @@ https://s3-ap-southeast-1.amazonaws.com/assets.skyfilabs.com/images/displaypictu
 
 ## REFENCES:
 
-Google.com
-Youtube.com
-References
-www.arduino.org
-www.beyondlogic.org
-www.wikipedia.org
-www.elementzonline.com
-www.elementztechblog.wordpress.com
+* Google.com
+* Youtube.com
+* References
+* www.arduino.org
+* www.beyondlogic.org
+* www.wikipedia.org
+* www.elementzonline.com
+* www.elementztechblog.wordpress.com
