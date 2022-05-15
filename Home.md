@@ -22,7 +22,7 @@ Build an automatically controlled efficiently movable pick and place bot which p
 |13.| What amount of weight should the model lift?| It should lift up to 2 kg of weight. |||y|
 |14.| What should be the reaction time of the arm of your model?| It should be 12 to 15 seconds. |y|||
 |15.| should your model be automatic or remote controlled?|It should have both the options. |||y|
-|16.| should your model be controlled by blue-tooth connection?| Yes.||||
+|16.| should your model be controlled by blue-tooth connection?| Yes.||y||
 
 
 ## INTRODUCTION:
