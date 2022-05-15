@@ -1,4 +1,4 @@
-
+                                      PICK and place robotic arm Using PLC
  #INTRODUCTION:
 To design, build, and test a Pick and Place Robotic Arm System using Programmable Logic Controller (PLC). The present system provides an automated solution for industry requirements for pick and place operation. Robotic pick and place automation speed up the process of picking parts up and placing them in new location, increasing production requirements for pick and place operation. Robotic pick and place automation speed up the process of picking parts up and placing them in new location, increasing production rate. In this project we are designing complete model of pick and place robotic arm. The process variables that are to be controlled in this project are movement of arm, position of arm, etc. The project includes creating a model.
 The complete process is controlled by using Programmable Logic Controller (PLC). In this model the object is picked by arm automatically from conveyor belt and place it to desired position.
@@ -94,10 +94,29 @@ arm 90, 180, 270, 360 degrees according to requirement and with correspondence t
 # CONCLUSION
 A robotic arm is type of a mechanical arm which function is as similar to human arm. After detailed study, it is easily programmable and to operate. It is fully automatic system but one can operate it manually also. Conclusively, this project helps to find solution for difficulties coming in
 industrial automation. The robotic arm is used for material handling, object sorting, welding, grinding, spray painting purposes. A successful model of Pick and Place Robotic Arm has designed using PLC.
-#SOURCE
-[1] ROBOT ARM CONTROL WITH ARDUINO By Abdel latif Baba.
-[2] Design, Manufacturing and Analysis of Robotic Arm with SCARA Configuration Kaushik Phasale, Praveen Kumar, Akshay Raut, Ravi Ranjan Singh, Amit Nichat and Deparatment of Mechanical Engineering, JSPM’s Bhivarabai Sawant Institute of Technology & Research, Wagholi, Pune, Maharasthra, India.
-[3] Object detection and recognition for a pick and place Robot by Rahul Kumar ; Sunil Lal ; Sanjesh Kumar ; Praneel Chand published in Asia-Pacific World Congress on Computer Science and Engineering.
-[4] GUI Based Pick and Place Robotic Arm for Multipurpose Industrial Applications by Rasika Yenorkar ; U. M. Chaskar in 2018 Second International Conference on Intelligent Computing and Control Systems(ICICCS).
-[5] Motion Control of Robotic Arm for Micro- Positioning in Industrial Application by Prachi
-[6] P. Sonawanc ; Gayatri M. Phade published in 2018 International Conference On Advances in Communication and Computing Technology
+
+ #APPLICATIONS:
+designed using PLC.
+
+#Advantages
+1)Higher accuracy and repeatability.
+2)Increase productivity.
+3)Easily programmable.
+4)Reduces time.
+ #Disadvantages
+1)Expensive.
+2)Sometimes hazardous.
+3)Increase requirement of skilled technicians.
+4)Maintenance.
+#APPLICATIONS
+1)Material handling.
+2)Industrial application.
+3)For pick and place of objects.
+4)Reduces time Maintenance Product packing.
+  #SOURCE
+[1] ROBOT ARM CONTROL WITH ARDUINO By Abdellatif Baba.
+[2] Design, Manufacturing and Analysis of Robotic Arm with  SCARA Configuration Kaushik Phasale, Praveen Kumar,  Akshay Raut, Ravi Ranjan Singh, Amit Nichat and  Deparatment of Mechanical Engineering, JSPM’s Bhivarabai Sawant Institute of Technology  & Research, Wagholi, Pune, Maharasthra, India.
+[3] Object detection and recognition for a pick and place Robot  by Rahul Kumar ; Sunil Lal ; Sanjesh Kumar ; Praneel  Chand published in Asia-Pacific World Congress on Computer Science and Engineering.
+[4] GUI Based Pick and Place Robotic Arm for Multipurpose  Industrial Applications by Rasika Yenorkar ; U. M. Chaskar in  2018 Second International Conference on Intelligent Computing  and Control Systems(ICICCS).
+[5] Motion Control of Robotic Arm for Micro- Positioning in  Industrial Application by Prachi
+[6] P. Sonawanc ; Gayatri M. Phade published in 2018  International Conference On Advances in Communication and  Computing Technology (ICACCT).
