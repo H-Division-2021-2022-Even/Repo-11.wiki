@@ -12,6 +12,13 @@ DIFFERENT PARTS OF PUCK AND PLACE ARE:
 5. CONTROLLERS: controllers synchronize and control the movement of the different actuators of a robot, there by being the brain behind the smooth robotic operation. 
 
 MATERIALS REQUIRED:
-Steel, Cast iron and aluminum are most often used for the arms and bases of robots.   
+Steel, Cast iron and aluminum are most often used for the arms and bases of robots.  
+
+IMAGES:
+![image](https://user-images.githubusercontent.com/105409871/168557850-f606c62d-0b29-4cda-bca6-a78529878a64.png)
+
+![image](https://user-images.githubusercontent.com/105409871/168558046-20f1eafc-57a8-4c0f-96de-ef7813c6cbc1.png)
+
+ 
  
 
