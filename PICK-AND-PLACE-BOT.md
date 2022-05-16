@@ -35,12 +35,12 @@ Sensors: They are used to sense the internal as well as the external state to ma
 Controller: It is used to control the actuators based on the sensor feedback and thus control the motion of each and every joint and eventually the movement of the end effector.
 
 Mechanism:
-Pick and place robots are usually mounted on a stable stand, strategically positioned to reach their entire work envelope. Advanced vision systems enable them to grasp and move objects on a conveyor belt, which can be used in a variety of different ways.
+Pick and place automation speeds up the process of picking up parts or items and placing them in other locations. Automating this process helps to increase production rates. Pick and place robots handle repetitive tasks while freeing up human workers to focus on more complex work
 
 
 Images: 
 
-<img src="https://i.ytimg.com/vi/1C_9PN-yDVg/maxresdefault.jpg" width=400> <img src="https://5.imimg.com/data5/HV/WQ/MY-3919825/pick-and-place-robot-500x500.jpg" width=400>
+<<img src="https://i.ytimg.com/vi/1C_9PN-yDVg/maxresdefault.jpg" width=400> <img src="https://5.imimg.com/data5/HV/WQ/MY-3919825/pick-and-place-robot-500x500.jpg" width=400>
 
 
 
