@@ -7,7 +7,7 @@ Build an automatically controlled efficiently movable pick and place bot which p
 ## PROBLEM DEFINITON: 
 |SL.NO | QUESTIONS | ANSWERS | OBJECTIVES | FUNTIONS | CONSTRAINTS |
 |------|-----------|---------|------------|----------|-------------|
-| 1. |How should the model be controlled?| It should be controlled automatically |y | | |
+| 1. |How should the model be controlled?| It should be mobile  controlled  |y | | |
 | 2. |What will be your budget for making this model?| It should be cost efficient. |y|||
 |3. | What should be the weight of the load your model holds? | It should not exceed 5 kg. | ||y|
 |4. | What should be the dimension of your model? | It should be of the dimensions 25cm*25cm*25cm. |||y|
