@@ -34,7 +34,9 @@ Mechanism:
 Pick and place robots are usually mounted on a stable stand, strategically positioned to reach their entire work envelope. Advanced vision systems enable them to grasp and move objects on a conveyor belt, which can be used in a variety of different ways.
 
 
-Images:
+Images: 
+
+<img src="https://i.ytimg.com/vi/1C_9PN-yDVg/maxresdefault.jpg" width=400> <img src="https://5.imimg.com/data5/HV/WQ/MY-3919825/pick-and-place-robot-500x500.jpg" width=400>
 
 
 
