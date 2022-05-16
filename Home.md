@@ -15,7 +15,7 @@ Build an automatically controlled efficiently movable pick and place bot which p
 |6. | Should your model be movable ?| no. |y|||
 |7. | How does this really help your industry? | It speeds up the picking and placing process and reduces labor intensive work. ||y||
 |8. | How should your model be designed? | It should be aesthetically pleasing and durable. |y|||
-|9. | What is the proper motor sizing of the robot?| Motor should be small in size.|||y|
+|9. | What is the proper motor sizing of the robot?| Motor should be small in size. |y|||
 |10.| What is the deadline to deliver this model? | 2 months. |||y|
 |11.| How  fast should be this model ?|It should pick and place up to fifty products per hour. |y|||
 |12.| do you want any battery backup? |Yes, at least 2 hours of backup is needed. |||y|
