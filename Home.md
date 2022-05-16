@@ -26,7 +26,7 @@ Build an automatically controlled efficiently movable pick and place bot which p
 |17.|How will the model be used?| The model should pick up the load from one place and should place it at the other place||y|
 |18.|What should the reaction time of the model be?|The reaction time of the model should be 15 sec . |||y|
 |19.|Do you want any sensors in the model?|Yes, we need the sensors to be used in the model so that they sense the different objects placed .|y||
-|20.|Do you need battery backup?| Yes we need the battery backup for at least 2-hours|||y|
+|20.|| |||y|
 ## INTRODUCTION:
 
 Pick and place robots are commonly used in modern manufacturing environments. Pick and place automation speeds up the process of picking up parts or items and placing them in other locations. Automating this process helps to increase production rates.
