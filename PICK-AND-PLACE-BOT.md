@@ -28,7 +28,11 @@ Spur Gear:
 Spur gears or straight-cut gears are the simplest type of gear. They consist of a cylinder or disk with teeth projecting radially. Viewing the gear at 90 degrees from the shaft length (side on) the tooth faces are straight and aligned parallel to the axis of rotation. Looking down the length of the shaft, a tooth's cross section is usually not triangular. Instead of being straight (as in a triangle) the sides of the cross section have a curved form (usually involute and less commonly cycloidal) to achieve a constant drive ratio. Spur gears mesh together correctly only if fitted to parallel shafts.[1] No axial thrust is created by the tooth loads. Spur gears are excellent at moderate speeds but tend to be noisy at high speeds.
 
 Materials Require:
-A simple pick and place robot consists of two rigid bodies on a moving base, connected together with rotary joint. A rotary joint is a one which provides rotation in 360 degrees around any one of the axes. The bottom or the base is attached with wheels which provide linear movement.
+A Rover: It is the main body of the robot consisting of several rigid bodies like a cylinder or a sphere, joints and links. It is also known as a manipulator.
+End Effector: It is the body connected to the last joint of the rover which is used for the purpose of gripping or handling objects. It can be an analogy to the arm of a human being.
+Actuators: They are the drivers of the robot. It actually actuates the robot. It can be any motor like servo motor, stepper motor or pneumatic or hydraulic cylinders.
+Sensors: They are used to sense the internal as well as the external state to make sure the robot functions smoothly as a whole. Sensors involve touch sensors, IR sensor etc.
+Controller: It is used to control the actuators based on the sensor feedback and thus control the motion of each and every joint and eventually the movement of the end effector.
 
 Mechanism:
 Pick and place robots are usually mounted on a stable stand, strategically positioned to reach their entire work envelope. Advanced vision systems enable them to grasp and move objects on a conveyor belt, which can be used in a variety of different ways.
@@ -37,7 +41,6 @@ Pick and place robots are usually mounted on a stable stand, strategically posit
 Images: 
 
 <img src="https://i.ytimg.com/vi/1C_9PN-yDVg/maxresdefault.jpg" width=400> <img src="https://5.imimg.com/data5/HV/WQ/MY-3919825/pick-and-place-robot-500x500.jpg" width=400>
-
 
 
 
