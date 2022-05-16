@@ -1,0 +1,47 @@
+Name Of The Boat:Pick And Place Boat
+
+PICK And Place Boat:
+Pick and place automation speeds up the process of picking up parts or items and placing them in other locations. Automating this process 
+
+Robotics-Robotics is an interdisciplinary branch of 
+engineering and science. It includes 
+
+1. Mechanical engineering,
+2. Electronic engineering,
+3. Information engineering,
+4. Computer science
+5. Instrumentation and others
+
+Robotic Arm:
+robotic arm is a type of mechanical arm usually programmable with similar functions to a human arm; the arm may be the sum total of the mechanism or may be part of a more complex robot. The links of such a manipulator are connected by joints allowing either rotational motion (such as in an articulated robot) or translational (linear) displacement. The links of the manipulator can be considered to form a kinematic chain. The terminus of the kinematic chain of the manipulator is called the end effector and it is analogous to the human hand. However, the term "robotic hand" as a synonym of the robotic arm is often proscribed.
+
+PLC:
+Programmable Logic Controller(PLC) or programmable controller is an industrial computer that has been ruggedized and adapted for the control of manufacturing processes, such as assembly lines, machines, robotic devices, or any activity that requires high reliability, ease of programming, and process fault diagnosis. Dick Morley is considered as the father of PLC as he had invented the first PLC, the Modicon 084, for General Motors in 1968.
+
+Grippers:
+gripper is something that grips things or makes it easier to grip things. It may refer to
+grippers, tools for building hand strength
+a Robot end effector, the "hand" of a robot
+a person working in a grip a position held in filmmaking
+
+Spur Gear:
+Spur gears or straight-cut gears are the simplest type of gear. They consist of a cylinder or disk with teeth projecting radially. Viewing the gear at 90 degrees from the shaft length (side on) the tooth faces are straight and aligned parallel to the axis of rotation. Looking down the length of the shaft, a tooth's cross section is usually not triangular. Instead of being straight (as in a triangle) the sides of the cross section have a curved form (usually involute and less commonly cycloidal) to achieve a constant drive ratio. Spur gears mesh together correctly only if fitted to parallel shafts.[1] No axial thrust is created by the tooth loads. Spur gears are excellent at moderate speeds but tend to be noisy at high speeds.
+
+Materials Require:
+A simple pick and place robot consists of two rigid bodies on a moving base, connected together with rotary joint. A rotary joint is a one which provides rotation in 360 degrees around any one of the axes. The bottom or the base is attached with wheels which provide linear movement.
+
+Mechanism:
+Pick and place robots are usually mounted on a stable stand, strategically positioned to reach their entire work envelope. Advanced vision systems enable them to grasp and move objects on a conveyor belt, which can be used in a variety of different ways.
+
+
+Images:
+
+
+
+
+
+References:
+www.google.com
+Chrome
+
+
