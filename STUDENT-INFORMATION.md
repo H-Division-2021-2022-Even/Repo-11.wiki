@@ -1,7 +1,12 @@
-|SL.NO | NAME OF THE STUDENT | USN | ROLL NUMBER | DEPARTMENT |
-|------|---------------------|-----|-------------|------------|
-|1.|ADITI KHYADAD|01FE21BCS072|830|COMPUTER SCIENCE|
-|2.|GOURI ARUNKUMAR H|01FE21BCS043|802|COMPUTER SCIENCE|
-|3.|MANAV P HEGDE|01FE21BCS061|820|COMPUTER SCIENCE|
-|4.|PRASHANT IBRAHIMPUR|01FE21BCS047|806|COMPUTER SCIENCE|
+
+Name:Pick And Place Boat
+
+Materials:two rigid bodies on a moving base, connected together with rotary joint.
+*3D Sensors
+
+Mechanism:Advanced vision systems enable them to grasp and move objects on a conveyor belt.
+        *speeds up the process of picking up parts or items and placing them in other locations
+
+Images:https://images..txt
+       
 
