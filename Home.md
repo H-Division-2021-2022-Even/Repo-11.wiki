@@ -27,15 +27,3 @@ Build an automatically controlled efficiently movable pick and place bot which p
 |18.|What should the reaction time of the model be?|The reaction time of the model should be 15 sec . |||y|
 |19.|Do you want any sensors in the model?|Yes, we need the sensors to be used in the model so that they sense the different objects placed .|y||
 |20.|How accurate is your model?|The model should have an accuracy of 0.1sec.|||y|
-## INTRODUCTION:
-
-Pick and place robots are commonly used in modern manufacturing environments. Pick and place automation speeds up the process of picking up parts or items and placing them in other locations. Automating this process helps to increase production rates.
-
-The present system provides an automated solution for industry requirements for pick and place operation. Robotic pick and place automation speed up the process of picking parts up and placing them in new location, increasing production rate. In this project we are designing complete model of pick and place robotic arm. The process variables that are to be controlled in this project are movement of arm, position of arm, etc. The project includes creating a model. The complete process is controlled by using Programmable Logic Controller (PLC). In this model the object is picked by arm automatically from conveyor belt and place it to desired position.
-
-### BENEFITS OF A PICK AND PLACE ROBOT:
-
-The primary benefits of pick and place robots are speed and consistency. Robots can be customized to meet specific production requirements, and they’re easily programmable so they can be used for multiple applications. While designs vary, pick and place robots are often small in size and lightweight, making them ideal for use in applications where space is limited.
-
-Small pick and place robots help to increase output, aiding with the order picking and packaging processes in warehouse settings. They also provide good ROI to manufacturers. In both settings, pick and place robots relieve associates and operators of monotonous, repetitive work, which boosts productivity while alleviating the physical strain on human workers that commonly results from performing these types of tasks.
-
