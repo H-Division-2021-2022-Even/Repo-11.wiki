@@ -7,7 +7,7 @@ Build an automatically controlled efficiently movable pick and place bot which p
 ## PROBLEM DEFINITON: 
 |SL.NO | QUESTIONS | ANSWERS | OBJECTIVES | FUNTIONS | CONSTRAINTS |
 |------|-----------|---------|------------|----------|-------------|
-| 1. |How should the model be controlled?| It should be mobile  controlled  |y | | |
+| 1. |How should the model be controlled?|The model should be mobile controlled.|![image](https://user-images.githubusercontent.com/105139709/168875756-ddddc644-8d9e-493a-9fe9-2ce9d4dc9c97.png) |y | | |
 | 2. |What will be your budget for making this model?| It should be cost efficient. |y|||
 |3. | What should be the weight of the load your model holds? | It should not exceed 5 kg. | ||y|
 |4. | What should be the dimension of your model? | It should be of the dimensions 25cm*25cm*25cm. |||y|
@@ -27,3 +27,22 @@ Build an automatically controlled efficiently movable pick and place bot which p
 |18.|What should the reaction time of the model be?|The reaction time of the model should be 15 sec . |||y|
 |19.|Do you want any sensors in the model?|Yes, we need the sensors to be used in the model so that they sense the different objects placed .|y||
 |20.|How accurate is your model?|The model should have an accuracy of 0.1sec.|||y|
+
+
+
+|SL.NO| OBJECTIVES |
+|-----|------------|
+|1.|The model should be mobile controlled.|
+PRASHANT CONTINUE HERE........
+
+
+
+|SL.NO| FUNCTIONS|
+|-----|----------|
+|1.|PRASHANT CONTINUE HERE........
+
+
+
+|SL.NO| CONSTRAINTS |
+|-----|-------------|
+|1.|PRASHANT CONTINUE HERE........
